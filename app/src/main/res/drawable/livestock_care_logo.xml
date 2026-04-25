@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    <!-- Outer Ring -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M100,75m-65,0a65,65 0,1 1,130 0a65,65 0,1 1,-130 0" />
+    <!-- Leaf / Nature element -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M100,25 C80,25 65,45 65,75 C65,105 80,125 100,125 C120,125 135,105 135,75 C135,45 120,25 100,25 Z" />
+    <!-- Animal silhouette inside -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,50 L110,70 L125,70 L115,85 L120,105 L100,90 L80,105 L85,85 L75,70 L90,70 Z" />
+</vector>
